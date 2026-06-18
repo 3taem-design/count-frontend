@@ -1,0 +1,175 @@
+/* تنسيقات عامة تشبه واجهات تطبيقات الجوال المظلمة */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Cairo', sans-serif;
+}
+
+body {
+    background-color: #0d1117;
+    color: #c9d1d9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 15px;
+}
+
+/* حاوية التطبيق المصممة لتناسب أبعاد الجوال */
+.app-container {
+    width: 100%;
+    max-width: 420px;
+    background-color: #161b22;
+    border: 1px solid #30363d;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.5);
+}
+
+.app-header {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.game-icon {
+    font-size: 45px;
+    color: #58a6ff;
+    margin-bottom: 10px;
+}
+
+.app-header h1 {
+    font-size: 22px;
+    color: #f0f6fc;
+}
+
+.app-header p {
+    font-size: 12px;
+    color: #8b949e;
+    margin-top: 5px;
+}
+
+/* كروت المدخلات والنتائج */
+.calculator-card, .results-card {
+    background-color: #21262d;
+    border: 1px solid #30363d;
+    border-radius: 12px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+.input-group label {
+    font-size: 13px;
+    margin-bottom: 6px;
+    color: #c9d1d9;
+}
+
+.input-group label i {
+    color: #58a6ff;
+    margin-left: 5px;
+}
+
+.input-group input {
+    background-color: #0d1117;
+    border: 1px solid #30363d;
+    color: #f0f6fc;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    text-align: center;
+}
+
+.input-group input:focus {
+    border-color: #58a6ff;
+}
+
+/* زر الحساب */
+.btn-calculate {
+    width: 100%;
+    background: linear-gradient(90deg, #1f6feb, #58a6ff);
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.btn-calculate:hover {
+    transform: scale(1.02);
+}
+
+/* عرض النتائج */
+.results-card h3 {
+    font-size: 14px;
+    color: #58a6ff;
+    margin-bottom: 12px;
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 5px;
+}
+
+.result-item {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+.result-item strong {
+    color: #3fb950; /* لون أخضر للمؤشرات الناجحة */
+}
+
+.tip-text {
+    font-size: 11px;
+    color: #8b949e;
+    margin-top: 10px;
+    text-align: center;
+    font-style: italic;
+}
+.btn-secondary {
+    width: 100%;
+    padding: 10px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+.round-player-row input[type="number"]::-webkit-inner-spin-button,
+.round-player-row input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+.btn-nav-prev {
+    color: white;
+    border: none;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+}
+.btn-end-action {
+    border: none;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 14px;
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.1s;
+}
+.btn-end-action:hover {
+    transform: scale(1.1);
+}
