@@ -2,8 +2,8 @@
 <html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>حاسبة الألعاب الجماعية والدومينو</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>حاسبة الألعاب</title>
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="style.css">
@@ -11,14 +11,12 @@
 <body>
 
     <div class="app-container">
-        <!-- رأس التطبيق -->
         <div class="app-header">
             <i class="fa-solid fa-dice-d6 game-icon" style="color: #2ed573;"></i>
             <h1>حاسبة الألعاب الذكية</h1>
             <p>سجل النقاط، أدر الفرق، والعب بجولات متتالية</p>
         </div>
 
-        <!-- الخطوة 1: اختيار اللعبة وإعدادات الاستبعاد -->
         <div class="calculator-card" id="step-game-select">
             <div class="input-group">
                 <label><i class="fa-solid fa-gamepad"></i> اختر اللعبة الحالية:</label>
@@ -29,7 +27,6 @@
                 </select>
             </div>
 
-            <!-- يظهر فقط إذا تم اختيار لعبة حريق -->
             <div class="input-group" id="elimination-zone" style="display: none;">
                 <label><i class="fa-solid fa-skull-crossbones"></i> حد نقاط الاستبعاد (الخسارة):</label>
                 <input type="number" id="maxPoints" value="31" placeholder="مثال: 31 أو 101">
@@ -40,15 +37,12 @@
             </button>
         </div>
 
-        <!-- الخطوة 2: أسماء اللاعبين وإضافة لاعب جديد -->
         <div class="calculator-card" id="step-players-input" style="display: none;">
             <h3 id="playersStepTitle"><i class="fa-solid fa-users"></i> أسماء اللاعبين (أقل عدد 4):</h3>
             
             <div id="players-names-inputs">
-                <!-- يتم توليد الخانات تلقائياً -->
-            </div>
+                </div>
 
-            <!-- زر إضافة لاعب يختفي تلقائياً في الدومينو لأنها تعتمد على 4 لاعبين فقط لتشكيل فريقين -->
             <button id="addPlayerBtn" class="btn-secondary" onclick="addNewPlayerInput()" style="margin-top: 10px; background: #2f3542; color: #fff; border: 1px solid #57606f;">
                 <i class="fa-solid fa-user-plus"></i> إضافة لاعب جديد
             </button>
@@ -59,11 +53,9 @@
             </div>
         </div>
 
-        <!-- الخطوة 3: إدارة الجولات وتسجيل النقاط -->
         <div class="calculator-card" id="step-round-management" style="display: none;">
             <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px;">
                 <h3 id="roundTitle"><i class="fa-solid fa-dice"></i> الجولة الأولى</h3>
-                <!-- أزرار الإنهاء الدائمة في قمة اللعب -->
                 <div style="display: flex; gap: 5px;">
                     <button class="btn-end-action" onclick="endGameAndSwitchTeams()" title="إنهاء وتغيير الفرق" style="background: #eccc68; color: #2f3542;"><i class="fa-solid fa-people-arrows"></i></button>
                     <button class="btn-end-action" onclick="resetToGameSelect()" title="إنهاء واختيار لعبة أخرى" style="background: #ff4757; color: #fff;"><i class="fa-solid fa-power-off"></i></button>
@@ -71,7 +63,6 @@
             </div>
             <p id="roundTip" style="font-size: 11px; color: #a4b0be; margin-bottom: 15px;">اختر من لعب في هذه الجولة وسجل نقاطهم:</p>
             
-            <!-- شبكة تسجيل النقاط (تتغير ديناميكياً بين أفراد أو فرق) -->
             <div id="round-players-grid"></div>
 
             <div class="navigation-buttons" style="margin-top: 20px; display: flex; gap: 10px;">
@@ -80,7 +71,6 @@
             </div>
         </div>
 
-        <!-- لوحة النتائج التراكمية الإجمالية وحالة الفرق -->
         <div class="results-card" id="globalScoreboard" style="display: none;">
             <h3><i class="fa-solid fa-trophy"></i> جدول النقاط التراكمي الشامل:</h3>
             <div id="scoreboard-entries"></div>
